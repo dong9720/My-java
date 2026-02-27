@@ -11,7 +11,7 @@ public class Printme2 {
         pyoeng = 41.5;
 
         System.out.println("이름 : "+ name);
-        System.out.println("국어 : "+ kor);
+        System.out.println("일본어 : "+ kor);
         System.out.println("영어 : "+ eng);
         System.out.println("평균 : "+ pyoeng);
 
